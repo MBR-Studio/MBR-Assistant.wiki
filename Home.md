@@ -1,3 +1,4 @@
+## For English users: [English Edition](https://github.com/MBR-Studio/MBR-Assistant/wiki/Home-EN)
 # 欢迎下载 MBRjun Turbo
 MBRjun Turbo 是一款**服务器优化软件**，适用于 **64 位的 Windows** , 下载地址：
 ## 开faaaaaaa说明
