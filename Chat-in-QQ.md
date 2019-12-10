@@ -1,6 +1,7 @@
 
 # 欢迎和我们聊天：群号754510431
-## 点击加群：[MBR粉丝群](https://jq.qq.com/?_wv=1027&k=546xoLm) [MBR粉丝群(备用入口)](https://jq.qq.com/?_wv=1027&k=5gGt5cC) [MBR粉丝群(备用入口)](https://jq.qq.com/?_wv=1027&k=5U52cjU)
+## 点击加群：[MBR粉丝群](https://jq.qq.com/?_wv=1027&k=546xoLm) 
+## 备用入口：[MBR粉丝群(备用入口)](https://jq.qq.com/?_wv=1027&k=5gGt5cC) [MBR粉丝群(备用入口)](https://jq.qq.com/?_wv=1027&k=5U52cjU)
 
 ## 禁止刷屏
 ### 刷屏
